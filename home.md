@@ -15,7 +15,7 @@ This evaluation uses TAC-KBP and therefore follows its philosophy.
 In addition to this, we aim to fix various errors found in such evaluations,
 therefore we sometimes reference various error types.
 
-All these concepts are described in the [Error Analysis](https://gitlab.semanticlab.net/eval/nel_archive/wikis/error_analysis) page.
+All these concepts are described in the [Error Analysis](https://github.com/modultechnology/nel_errors/wiki/error_analysis) page.
 
 
 # INSTALLATION
